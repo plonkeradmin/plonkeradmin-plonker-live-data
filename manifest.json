@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-07T15:52:05.019994+00:00",
-  "snapshot_id": "20261207T155205019-60050202bb18",
+  "generated_at_utc": "2026-12-08T15:41:51.572537+00:00",
+  "snapshot_id": "20261208T154151572-2f8134203069",
   "json": "plonker-data.json",
   "gzip": "plonker-data.json.gz",
-  "json_bytes": 31308468,
-  "gzip_bytes": 2614953,
-  "sha256": "60050202bb183be67f22c99504e0c69ed7755348af4810e5335f4125c19e0dab",
+  "json_bytes": 31375177,
+  "gzip_bytes": 2618159,
+  "sha256": "2f8134203069c4a15beffa79aefe3b0ddcb02361ba7c18e390496cc5f4ee91d7",
   "pipeline_sha256": "032221ecc40bdbda5ebaa74a01a36e39666168deb39825ea98c2cc253a173938",
   "stores": 145,
-  "products": 19696,
-  "prices": 126881
+  "products": 19738,
+  "prices": 127157
 }
